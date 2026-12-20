@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" preserveAspectRatio="none">
+  <style>
+    .line { stroke: #6d5d50; stroke-width: 1.5; stroke-opacity: 0.14; fill: none; }
+    .nail { fill: #8c7a69; fill-opacity: 0.28; }
+  </style>
+
+  <!-- top left -->
+  <g>
+    <circle class="nail" cx="70" cy="80" r="4"/>
+    <circle class="nail" cx="180" cy="60" r="4"/>
+    <circle class="nail" cx="290" cy="95" r="4"/>
+    <circle class="nail" cx="110" cy="180" r="4"/>
+    <circle class="nail" cx="240" cy="220" r="4"/>
+    <circle class="nail" cx="330" cy="180" r="4"/>
+    <circle class="nail" cx="90" cy="300" r="4"/>
+    <circle class="nail" cx="210" cy="330" r="4"/>
+    <circle class="nail" cx="340" cy="300" r="4"/>
+
+    <line class="line" x1="70" y1="80" x2="290" y2="95"/>
+    <line class="line" x1="70" y1="80" x2="240" y2="220"/>
+    <line class="line" x1="180" y1="60" x2="330" y2="180"/>
+    <line class="line" x1="290" y1="95" x2="110" y2="180"/>
+    <line class="line" x1="110" y1="180" x2="340" y2="300"/>
+    <line class="line" x1="240" y1="220" x2="90" y2="300"/>
+    <line class="line" x1="330" y1="180" x2="210" y2="330"/>
+    <line class="line" x1="90" y1="300" x2="340" y2="300"/>
+    <line class="line" x1="180" y1="60" x2="210" y2="330"/>
+    <line class="line" x1="70" y1="80" x2="340" y2="300"/>
+  </g>
+
+  <!-- bottom right -->
+  <g>
+    <circle class="nail" cx="1270" cy="900" r="4"/>
+    <circle class="nail" cx="1390" cy="860" r="4"/>
+    <circle class="nail" cx="1510" cy="900" r="4"/>
+    <circle class="nail" cx="1240" cy="1010" r="4"/>
+    <circle class="nail" cx="1370" cy="1040" r="4"/>
+    <circle class="nail" cx="1490" cy="1000" r="4"/>
+    <circle class="nail" cx="1290" cy="1130" r="4"/>
+    <circle class="nail" cx="1410" cy="1110" r="4"/>
+    <circle class="nail" cx="1530" cy="1140" r="4"/>
+
+    <line class="line" x1="1270" y1="900" x2="1510" y2="900"/>
+    <line class="line" x1="1270" y1="900" x2="1490" y2="1000"/>
+    <line class="line" x1="1390" y1="860" x2="1240" y2="1010"/>
+    <line class="line" x1="1510" y1="900" x2="1370" y2="1040"/>
+    <line class="line" x1="1240" y1="1010" x2="1530" y2="1140"/>
+    <line class="line" x1="1370" y1="1040" x2="1290" y2="1130"/>
+    <line class="line" x1="1490" y1="1000" x2="1410" y2="1110"/>
+    <line class="line" x1="1390" y1="860" x2="1530" y2="1140"/>
+    <line class="line" x1="1270" y1="900" x2="1410" y2="1110"/>
+  </g>
+</svg>
