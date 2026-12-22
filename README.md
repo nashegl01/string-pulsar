@@ -1,4 +1,6 @@
 # string-pulsar
+
+[View live gallery](https://nashegl01.github.io/string-pulsar/structure/index.html)
 A responsive art portfolio website designed to showcase String Pulsar's string artwork through a clean, minimalist gallery.
 Features:
 Responsive, mobile-first design
